@@ -1,0 +1,15 @@
+username,email,full_name,role
+admin,admin@gradectf.local,System Administrator,admin
+teacher1,teacher1@gradectf.local,John Smith,teacher
+teacher2,teacher2@gradectf.local,Sarah Johnson,teacher
+student1,student1@gradectf.local,Alice Williams,student
+student2,student2@gradectf.local,Bob Brown,student
+student3,student3@gradectf.local,Charlie Davis,student
+student4,student4@gradectf.local,Diana Evans,student
+student5,student5@gradectf.local,Edward Fisher,student
+student6,student6@gradectf.local,Fiona Garcia,student
+student7,student7@gradectf.local,George Hill,student
+student8,student8@gradectf.local,Hannah Irving,student
+student9,student9@gradectf.local,Ivan Jenkins,student
+student10,student10@gradectf.local,Julia King,student
+spectator1,spectator@gradectf.local,Spectator User,spectator

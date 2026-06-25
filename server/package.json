@@ -1,0 +1,13 @@
+{
+  "name": "gradectf-ws-server",
+  "version": "1.0.0",
+  "description": "WebSocket server for GradeCTF real-time leaderboard",
+  "main": "ws-server.js",
+  "scripts": {
+    "start": "node ws-server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "mysql2": "^3.9.0"
+  }
+}

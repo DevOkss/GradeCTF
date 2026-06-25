@@ -1,0 +1,5 @@
+Options +Indexes
+AuthType Basic
+AuthName "Restricted Access"
+AuthUserFile "D:/laragon/www/GradeCTF/public/backups/.htpasswd"
+Require valid-user
